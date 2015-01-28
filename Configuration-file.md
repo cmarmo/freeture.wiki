@@ -1,0 +1,1 @@
+The configuration file configuration.cfg is mainly made for the mode 3 of FreeTure (meteor detection mode).
