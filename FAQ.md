@@ -1,0 +1,1 @@
+Here are the frequently questions asked about FreeTure.
