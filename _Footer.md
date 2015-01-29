@@ -1,1 +1,1 @@
-Smile! You are on FreeTure wiki 
+Smile! You are on [FreeTure wiki](Home)! 
