@@ -1,4 +1,4 @@
-# Welcome to the freeture wiki!
+# Welcome to the FreeTure wiki!
 
 #### [Getting started](Getting-started)
 #### [Installing FreeTure](Installing-FreeTure)
