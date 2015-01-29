@@ -1,0 +1,1 @@
+Smile! You are on FreeTure wiki 
