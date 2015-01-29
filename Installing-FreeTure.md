@@ -1,3 +1,5 @@
+The `FreeTure` source code is available from [github](https://github.com/fripon/freeture)
+
 **Linux systems**
 
 * From sources
