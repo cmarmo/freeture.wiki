@@ -6,14 +6,14 @@
 
 `freeture -h` or `freeture --help`
 
-![](https://github.com/fripon/freeture/blob/master/wiki/freeture_help.jpg)
+![](wiki/freeture_help.jpg)
 
 * **Which mode to use ?**
 
 Just type `freeture` and available modes will be printed.
 
 
-![](freeture.jpg)
+![](wiki/freeture.jpg)
 
 * **Which mode with which options ?**
 
@@ -23,7 +23,7 @@ Four modes are available with FreeTure. The third mode is the main one.
 
 `freeture -m 1`
 
-![](freeture_mode_1.png)
+![](wiki/freeture_mode_1.png)
 
 **MODE 2 : Check and print parameters of the configuration file**
 
