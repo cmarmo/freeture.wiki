@@ -55,7 +55,7 @@ _Available options_:
 
 5. `-g` or `--gain` set the gain.
 
-6. `-e` or `--exposure` set the exposure time.
+6. `-e` or `--exposure` set the exposure time (us).
 
 _Examples_:
 
