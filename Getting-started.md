@@ -37,7 +37,7 @@ This mode runs the meteor detection process and/or the stack process. It depends
 The `-c` option need to be used if the configuration file is not in the default location (`/usr/share/freeture/configuration.cfg`).
 The `-t` option can be used to define an execution time (in seconds) of freeture in mode 3. If it is not defined, freeture runs indefinitely. The other options have no effects on this third mode.
 
-`freeture -m 2 -t 3600 -c /home/fripon/configuration.cfg`
+`freeture -m 3 -t 3600 -c /home/fripon/configuration.cfg`
 
 **MODE 4 : Single capture**
 
