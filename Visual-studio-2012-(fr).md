@@ -57,3 +57,28 @@ PYLON_GENICAM = C:\Program Files\Basler\pylon 3.2\genicam
 1. Télécharger le SDK : http://www.theimagingsource.com/fr_FR/support/downloads/details/icimagingcontrol/
 
 ## 5) Dernières configurations
+1. Après avoir ajouter les différentes variables globales, redémarrer l'ordinateur.
+2. Lancer cmake et indiquer le chemin où se trouve le fichier CMakeLists.txt de freeture (freeture/cmake/). Créer un répertoire build dans le projet freeture et indiquer ce chemin dans "Where to build binaries"
+![](images/cmake_add_source_and_binaries.jpg)
+
+Cliquer sur le bouton "Configure" en bas de l'interface et choisir dans la liste déroulante de la nouvelle fenêtre : "Visual Studio 11 2012 Win64". Cliquer sur le bouton Finish, puis  sur le bouton "Generate". Aller dans le repertoire build pour lancer la solution freeture avec visual studio 2012.
+
+Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
+
+3. Pour le moment, des derniers ajustements sont encore nécessaires pour que la compilation se passe bien : 
+
+Dans l'explorateur de solutions -> Clique droit sur FreeTure -> Propriétés -> Editeur de liens -> Général ->Répertoires de biblitothèques supplémentaires : 
+- Ajouter le repertoire des librairies de pylon : C:\Program Files\Basler\pylon 3.2\lib\x64
+- Ajouter le répertoire des libraries d'Imaging source : C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug
+- Ajouter le repertoire des librairies de boost :  C:\Local\boost_1_55_0\boost_1_55_0\stage\lib
+Dans l'explorateur de solutions -> Clique droit sur FreeTure -> Propriétés -> Editeur de liens -> entrée ->Dépendances supplémentaires : 
+- Ajouter : TIS_UDSHL10d_x64.lib
+Dans l'explorateur de solutions -> Clique droit sur FreeTure -> Propriétés -> C/C++ -> Général -> Autres répertoires include :
+- Ajouter le chemin des includes de imaging source : C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\include 
+
+4. Générer le projet : 
+![](images/vs_generate.jpg)
+
+5. Ajouter des arguments en entrée du programme
+Clique droit sur le projet FreeTure -> Propriétés
+![](images/vs_arguments.jpg)
