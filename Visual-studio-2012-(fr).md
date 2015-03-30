@@ -43,6 +43,8 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 
 ### 4.3. OPENCV
 1. Télécharger opencv : http://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.10/
+2. Exécuter et extraire dans C:/Local/
+![](images/opencv_extract.jpg)
 1. Créer la variable d'environnement `OPENCV_DIR = C:\Local\opencv\build\`
 2. Ajouter à la variable d'environnement path : `C:\Local\opencv\build\x64\vc11\bin`
 
