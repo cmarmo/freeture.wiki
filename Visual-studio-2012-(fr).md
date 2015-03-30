@@ -39,7 +39,7 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 ![](images/zlib_webpage.jpg)
 3. Ouvrir l'invite de commandes développeur pour VS2012 et se placer dans C:\Local\boost_1_55_0\boost_1_55_0\
 4. Exécuter bootstrap.bat
-5. b2 --toolset=msvc-12.0 architecture=x86 address-model=64 --with-thread --with-system --with-date_time --with-filesystem --with-log --with-program_options --with-iostreams --with-serialization --with-chrono -sZLIB_SOURCE="C:\Local\zlib-1.2.8" --build-type=complete stage
+5. b2 --toolset=msvc-11.0 architecture=x86 address-model=64 --with-thread --with-system --with-date_time --with-filesystem --with-log --with-program_options --with-iostreams --with-serialization --with-chrono -sZLIB_SOURCE="C:\Local\zlib-1.2.8" --build-type=complete stage
 6. Ajouter les variables d'environnements :
 BOOST_INCLUDEDIR : C:\Local\boost_1_55_0\boost_1_55_0
 BOOST_LIBRARYDIR : C:\ Local\boost_1_55_0\boost_1_55_0\stage\lib
