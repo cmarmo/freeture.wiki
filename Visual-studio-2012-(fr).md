@@ -57,7 +57,7 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 3. Créer une variable d'environnement `TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 3. Ajouter à la variable d'environnement path : `C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 
-## 5) Génération de la solution FreeTure.
+## 5) Générer la solution FreeTure.
 1. Après avoir créé/modifié différentes variables d'environnements, redémarrez l'ordinateur.
 2. Lancer cmake.
 3. Indiquer le chemin où se trouve le fichier CMakeLists.txt de freeture (freeture/cmake/) dans "Where is the source code". 
@@ -70,6 +70,6 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 8. Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
 9. Générer le projet : 
 ![](images/vs_generate.jpg)
-10. Ajouter des arguments en entrée du programme
+10. Ajouter des arguments en entrée du programme. 
 Clique droit sur le projet FreeTure -> Propriétés
 ![](images/vs_arguments.jpg)
