@@ -3,7 +3,7 @@
 #### [Getting started](Getting-started)
 #### [Installing FreeTure](Installing-FreeTure)
 #### [Developper Guide](Developper Guide)
-* FreeTure project with visual studio
-* FreeTure project with codeblocks (Linux)
+* [FreeTure with visual studio](FreeTure with visual studio)
+* [FreeTure with codeblocks - Linux](FreeTure with codeblocks - Linux)
 #### [The configuration file](The-configuration-file)
 #### [FAQ](FAQ)
