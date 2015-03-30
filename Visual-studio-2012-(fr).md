@@ -44,3 +44,10 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 BOOST_INCLUDEDIR : C:\Local\boost_1_55_0\boost_1_55_0
 BOOST_LIBRARYDIR : C:\ Local\boost_1_55_0\boost_1_55_0\stage\lib
 
+### 4.3. OPENCV
+
+### 4.4. PYLON
+
+### 4.5. IMAGING SOURCE
+
+## 5) Dernières configurations
