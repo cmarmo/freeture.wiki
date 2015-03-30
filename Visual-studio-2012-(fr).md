@@ -9,6 +9,7 @@ Deux solutions: Cloner le projet (`git clone https://github.com/fripon/freeture.
 Lien de téléchargement :  http://www.microsoft.com/fr-fr/download/details.aspx?id=34673
 
 ## 3) Télécharger et installer cmake
+**cmake-3.2.1-win32-x86.exe**
 Lien de téléchargement : http://www.cmake.org/download/  
 Lors de l'installation, choisir l'option : **Add CMake to the system PATH for the current user**
 
