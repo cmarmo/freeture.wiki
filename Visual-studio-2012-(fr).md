@@ -1,4 +1,4 @@
-Ceci est un guide de configuration / génération du projet FreeTure pour Visual Studio 2012 / windows 64 bits. La première étape consiste à récupérer FreeTure depuis github. La deuxième et troisième, à respectivement installer Visual Studio 2012 et cmake. Ensuite il s'agit de récupérer les différentes librairies et enfin effectuer quelques dernières configurations avant de pouvoir compiler et exécuter FreeTure.
+Ceci est un guide de configuration / génération du projet FreeTure pour Visual Studio 2012 / windows 64 bits. La première étape consiste à récupérer FreeTure depuis github. La deuxième et troisième, à respectivement installer Visual Studio 2012 et cmake. Ensuite il s'agit de récupérer les différentes librairies et enfin de générer la solution FreeTure avec cmake.
 
 ## 1) Récupérer FreeTure
 Deux solutions: Cloner le projet (`git clone https://github.com/fripon/freeture.git`) ou télécharger son archive .zip
@@ -57,12 +57,14 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 3. Créer une variable d'environnement `TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 3. Ajouter à la variable d'environnement path : `C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 
-## 5) Dernières configurations
+## 5) Génération de la solution FreeTure avec cmake.
 1. Après avoir créé/modifié différentes variables d'environnements, redémarrez l'ordinateur.
 2. Lancer cmake et indiquer le chemin où se trouve le fichier CMakeLists.txt de freeture (freeture/cmake/). Créer un répertoire build dans le projet freeture et indiquer ce chemin dans "Where to build binaries"
 ![](images/cmake_add_source_and_binaries.jpg)
 
-Cliquer sur le bouton "Configure" en bas de l'interface et choisir dans la liste déroulante de la nouvelle fenêtre : "Visual Studio 11 2012 Win64". Cliquer sur le bouton Finish, puis  sur le bouton "Generate". Aller dans le repertoire build pour lancer la solution freeture avec visual studio 2012.
+Cliquer sur le bouton "Configure" en bas de l'interface et choisir dans la liste déroulante de la nouvelle fenêtre : "Visual Studio 11 2012 Win64". Cliquer sur le bouton Finish, puis  sur le bouton "Generate". 
+
+Aller dans le repertoire build pour lancer la solution freeture avec visual studio 2012:
 
 Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
 
