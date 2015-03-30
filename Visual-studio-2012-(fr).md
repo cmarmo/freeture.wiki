@@ -44,9 +44,16 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
  **BOOST_LIBRARYDIR : C:\ Local\boost_1_55_0\boost_1_55_0\stage\lib**
 
 ### 4.3. OPENCV
+1. Télécharger opencv
+1. Ajouter en variable d'environnement : 
+OPENCV_DIR = C:\Local\opencv\build\
 
 ### 4.4. PYLON
+1. Télécharger **"pylon 3.2.3 SDK for Windows 64 bit"** http://www.baslerweb.com/en/support/downloads/software-downloads?page=2
+2. Si ils n'y sont pas, ajouter les variables d'environnements : PYLON_ROOT = C:\Program Files\Basler\pylon 3.2\pylon
+PYLON_GENICAM = C:\Program Files\Basler\pylon 3.2\genicam
 
 ### 4.5. IMAGING SOURCE
+1. Télécharger le SDK : http://www.theimagingsource.com/fr_FR/support/downloads/details/icimagingcontrol/
 
 ## 5) Dernières configurations
