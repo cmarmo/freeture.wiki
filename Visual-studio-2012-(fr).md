@@ -2,7 +2,6 @@ Ceci est un guide de configuration / génération du projet FreeTure pour Visual
 
 ## 1) Récupérer FreeTure
 Deux solutions: Cloner le projet (`git clone https://github.com/fripon/freeture.git`) ou télécharger son archive .zip
-
 ![](images/clone_freeture.jpg)
 
 ## 2) Télécharger et installer Visual Studio 2012
@@ -43,7 +42,7 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 7. Créer la variable d'environnement `BOOST_LIBRARYDIR = C:\Local\boost_1_55_0\boost_1_55_0\stage\lib`
 
 ### 4.3. OPENCV
-1. Télécharger opencv
+1. Télécharger opencv : http://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.10/
 1. Créer la variable d'environnement `OPENCV_DIR = C:\Local\opencv\build\`
 2. Ajouter à la variable d'environnement path : `C:\Local\opencv\build\x64\vc11\bin`
 
