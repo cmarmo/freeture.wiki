@@ -29,8 +29,7 @@ Si une erreur apparaît :
 ![](images/cfitsio_error.jpg)
 Ouvrir le fichier C:/Local/cfit3370/simplerng.c avec notepad++ (Edition -> Convertir les sauts de ligne -> Convertir en Format Windows)
 ![](images/eol_conversion.jpg)
-9. Copier fitsio.h et longnam.h situé dans C:\Local\cfit3370\, vers C:\Local\cfit3370\cfitsio.build\Release\
-10. Ajouter dans la variable d'environnement Path :  C:\Local\cfit3370\cfitsio.build\Release\
+9. Ajouter dans la variable d'environnement Path :  C:\Local\cfit3370\cfitsio.build\Release\
 Panneau de configuration -> Système et sécurité -> Système -> Paramètres système avancés
 
 ### 4.2. BOOST
@@ -56,26 +55,18 @@ PYLON_GENICAM = C:\Program Files\Basler\pylon 3.2\genicam
 
 ### 4.5. IMAGING SOURCE
 1. Télécharger le SDK : http://www.theimagingsource.com/fr_FR/support/downloads/details/icimagingcontrol/
+2. Créer une variable d'environnement TIS_INCLUDEDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\include
+3. Créer une variable d'environnement TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug
+3. Ajouter à la variable d'environnement path : C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug
 
 ## 5) Dernières configurations
-1. Après avoir ajouter les différentes variables globales, redémarrer l'ordinateur.
+1. Après avoir créé/modifié différentes variables d'environnements, redémarrez l'ordinateur.
 2. Lancer cmake et indiquer le chemin où se trouve le fichier CMakeLists.txt de freeture (freeture/cmake/). Créer un répertoire build dans le projet freeture et indiquer ce chemin dans "Where to build binaries"
 ![](images/cmake_add_source_and_binaries.jpg)
 
 Cliquer sur le bouton "Configure" en bas de l'interface et choisir dans la liste déroulante de la nouvelle fenêtre : "Visual Studio 11 2012 Win64". Cliquer sur le bouton Finish, puis  sur le bouton "Generate". Aller dans le repertoire build pour lancer la solution freeture avec visual studio 2012.
 
 Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
-
-3. Pour le moment, des derniers ajustements sont encore nécessaires pour que la compilation se passe bien : 
-
-Dans l'explorateur de solutions -> Clique droit sur FreeTure -> Propriétés -> Editeur de liens -> Général ->Répertoires de biblitothèques supplémentaires : 
-- Ajouter le repertoire des librairies de pylon : C:\Program Files\Basler\pylon 3.2\lib\x64
-- Ajouter le répertoire des libraries d'Imaging source : C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug
-- Ajouter le repertoire des librairies de boost :  C:\Local\boost_1_55_0\boost_1_55_0\stage\lib
-Dans l'explorateur de solutions -> Clique droit sur FreeTure -> Propriétés -> Editeur de liens -> entrée ->Dépendances supplémentaires : 
-- Ajouter : TIS_UDSHL10d_x64.lib
-Dans l'explorateur de solutions -> Clique droit sur FreeTure -> Propriétés -> C/C++ -> Général -> Autres répertoires include :
-- Ajouter le chemin des includes de imaging source : C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\include 
 
 4. Générer le projet : 
 ![](images/vs_generate.jpg)
