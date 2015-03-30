@@ -2,14 +2,13 @@ Ceci est un guide de configuration / génération du projet FreeTure pour Visual
 
 ## 1) Récupérer FreeTure
 Deux solutions: Cloner le projet (`git clone https://github.com/fripon/freeture.git`) ou télécharger son archive .zip
-
 ![](images/clone_freeture.jpg)
 
 ## 2) Télécharger et installer Visual Studio 2012
 Lien de téléchargement :  http://www.microsoft.com/fr-fr/download/details.aspx?id=34673
 
 ## 3) Télécharger et installer cmake
-Lien de téléchargement : http://www.cmake.org/download/  
+Télécharger **cmake-3.2.1-win32-x86.exe** : http://www.cmake.org/download/  
 Lors de l'installation, choisir l'option : **Add CMake to the system PATH for the current user**
 
 ## 4) Récupérer les dépendances
@@ -43,7 +42,9 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 7. Créer la variable d'environnement `BOOST_LIBRARYDIR = C:\Local\boost_1_55_0\boost_1_55_0\stage\lib`
 
 ### 4.3. OPENCV
-1. Télécharger opencv
+1. Télécharger opencv : http://sourceforge.net/projects/opencvlibrary/files/opencv-win/2.4.10/
+2. Exécuter et extraire dans C:/Local/
+![](images/opencv_extract.jpg)
 1. Créer la variable d'environnement `OPENCV_DIR = C:\Local\opencv\build\`
 2. Ajouter à la variable d'environnement path : `C:\Local\opencv\build\x64\vc11\bin`
 
@@ -57,22 +58,19 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 3. Créer une variable d'environnement `TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 3. Ajouter à la variable d'environnement path : `C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 
-## 5) Génération de la solution FreeTure avec cmake.
+## 5) Générer la solution FreeTure.
 1. Après avoir créé/modifié différentes variables d'environnements, redémarrez l'ordinateur.
-2. Lancer cmake et indiquer le chemin où se trouve le fichier CMakeLists.txt de freeture (freeture/cmake/). Créer un répertoire build dans le projet freeture et indiquer ce chemin dans "Where to build binaries"
+2. Lancer cmake.
+3. Indiquer le chemin où se trouve le fichier CMakeLists.txt de freeture (freeture/cmake/) dans "Where is the source code". 
+4. Créer un répertoire build dans le projet ./freeture/ et indiquer ce chemin dans "Where to build binaries"
 ![](images/cmake_add_source_and_binaries.jpg)
-
-Cliquer sur le bouton "Configure" en bas de l'interface et choisir dans la liste déroulante de la nouvelle fenêtre : "Visual Studio 11 2012 Win64". Cliquer sur le bouton Finish, puis  sur le bouton "Generate". 
-
-Aller dans le repertoire build pour lancer la solution freeture avec visual studio 2012:
-
+5. Cliquer sur le bouton "Configure" en bas de l'interface et choisir dans la liste déroulante de la nouvelle fenêtre : "Visual Studio 11 2012 Win64". Cliquer sur le bouton Finish.
+6. Générer la solution (bouton Generate). 
+7. Aller dans le répertoire freeture/build pour lancer la solution freeture avec visual studio 2012:
 ![](images/vs_freeture_solution.jpg)
-
-Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
-
-4. Générer le projet : 
+8. Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
+9. Générer le projet : 
 ![](images/vs_generate.jpg)
-
-5. Ajouter des arguments en entrée du programme
+10. Ajouter des arguments en entrée du programme. 
 Clique droit sur le projet FreeTure -> Propriétés
 ![](images/vs_arguments.jpg)
