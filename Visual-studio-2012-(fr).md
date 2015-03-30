@@ -66,6 +66,8 @@ Cliquer sur le bouton "Configure" en bas de l'interface et choisir dans la liste
 
 Aller dans le repertoire build pour lancer la solution freeture avec visual studio 2012:
 
+![](images/vs_freeture_solution.jpg)
+
 Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
 
 4. Générer le projet : 
