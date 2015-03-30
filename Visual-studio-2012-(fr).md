@@ -57,7 +57,7 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 3. Créer une variable d'environnement `TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 3. Ajouter à la variable d'environnement path : `C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 
-## 5) Génération de la solution FreeTure avec cmake.
+## 5) Génération de la solution FreeTure.
 1. Après avoir créé/modifié différentes variables d'environnements, redémarrez l'ordinateur.
 2. Lancer cmake.
 3. Indiquer le chemin où se trouve le fichier CMakeLists.txt de freeture (freeture/cmake/) dans "Where is the source code". 
