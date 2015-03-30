@@ -47,6 +47,7 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 1. Télécharger opencv
 1. Ajouter en variable d'environnement : 
 OPENCV_DIR = C:\Local\opencv\build\
+2. Ajouter à la variable d'environnement path : C:\Local\opencv\build\x64\vc11\bin
 
 ### 4.4. PYLON
 1. Télécharger **"pylon 3.2.3 SDK for Windows 64 bit"** http://www.baslerweb.com/en/support/downloads/software-downloads?page=2
