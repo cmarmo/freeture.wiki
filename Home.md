@@ -6,4 +6,5 @@
 #### [FAQ](FAQ)
 #### [Developper Guide](Developper Guide)
 * [Visual studio 2012 (fr)](Visual studio 2012 (fr))
+* [Visual studio 2012 (en)](Visual studio 2012 (fr))
 * [Codeblocks Linux](Codeblocks Linux)
