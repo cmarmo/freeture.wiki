@@ -4,7 +4,7 @@ The following libraries must be installed on your system.
 
 * [BOOST](http://www.boost.org/) starting from version 1.54
 
-* [OpenCV](http://opencv.org/) starting from version 2.3
+* [OpenCV](http://opencv.org/) starting from version 2.3 (not working yet with ```OPENCV 3.0 Beta```)
 
 * [CFITSIO](http://heasarc.gsfc.nasa.gov/fitsio/fitsio.html) starting from version 2.3
 
