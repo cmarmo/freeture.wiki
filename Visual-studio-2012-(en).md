@@ -26,7 +26,7 @@ For instance, create a new directory `C:/local`. It will contain the different l
 8. Execute the command :  `cmake.exe --build . --config Release`
 If the following error occurs: 
 ![](images/cfitsio_error.jpg)
-Open the file C:/Local/cfit3370/simplerng.c with notepad++ (Edition -> Convert enf of line -> Convert in windows format)
+Open the file C:/Local/cfit3370/simplerng.c with notepad++ (Edit -> EOL Conversion -> Convert in windows format)
 ![](images/eol_conversion.jpg)
 9. Add in the environment variable path :  `C:\Local\cfit3370\cfitsio.build\Release\`
 control panel -> System and security -> System -> Advanced system settings
