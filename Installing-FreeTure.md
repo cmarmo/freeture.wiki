@@ -30,4 +30,4 @@ Before starting installation take a look on FreeTure [dependencies](FreeTure-Dep
 
 **Windows systems**
 
-TBW
+Windows package is not yet available. Please refer to [instructions for developers](Developer-Guide) under Windows.
