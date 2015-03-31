@@ -5,7 +5,7 @@ Two ways : Clone the project (`git clone https://github.com/fripon/freeture.git`
 ![](images/clone_freeture.jpg)
 
 ## 2) Donwload and install Visual Studio 2012
-Download link is (e.g.) :  http://www.microsoft.com/fr-fr/download/details.aspx?id=34673
+Download link is (e.g.) :  http://www.microsoft.com/en-us/download/confirmation.aspx?id=30678
 
 ## 3) Donwload and install cmake
 Donwload **cmake-3.2.1-win32-x86.exe** : http://www.cmake.org/download/  
