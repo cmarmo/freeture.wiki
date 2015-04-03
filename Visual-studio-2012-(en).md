@@ -53,7 +53,7 @@ control panel -> System and security -> System -> Advanced system settings
 2. Check that the following environment variables exist: PYLON_ROOT and PYLON_GENICAM.
 
 ### 4.5. IMAGING SOURCE
-1. Download the SDK : http://www.theimagingsource.com/fr_FR/support/downloads/details/icimagingcontrol/
+1. Download the SDK : http://www.theimagingsource.com/en_US/support/downloads/details/icimagingcontrol/
 2. Create the environment variable `TIS_INCLUDEDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\include`
 3. Create the environment variable `TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 3. Add to the environment variable path: `C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
