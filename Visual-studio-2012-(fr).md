@@ -30,6 +30,8 @@ Ouvrir le fichier C:/Local/cfit3370/simplerng.c avec notepad++ (Edition -> Conve
 ![](images/eol_conversion.jpg)
 9. Ajouter dans la variable d'environnement path :  `C:\Local\cfit3370\cfitsio.build\Release\`
 Panneau de configuration -> Système et sécurité -> Système -> Paramètres système avancés
+10. Créer une nouvelle variable d'environnement : CFITSIO_INCLUDEDIR = C:\Local\cfit3370
+11. Créer une nouvelle variable d'environnement : CFITSIO_LIBRARYDIR = C:\Local\cfit3370\cfitsio.build\Release
 
 ### 4.2. BOOST
 1. Récupérer la version 1.55 de boost : http://sourceforge.net/projects/boost/files/boost/1.55.0/
