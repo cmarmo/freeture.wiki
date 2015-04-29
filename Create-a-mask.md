@@ -1,4 +1,6 @@
-There are multiple ways to create a mask, in this example we will use Gimp.
+There are multiple ways to create a mask.
+The mask must be BMP monochrome or 8 bits image.
+In this example we will use Gimp.
 
 1. Run FreeTure in mode 4 to get a single capture
 `freeture -m 4 -g 2 -e 150 --camtype DMK_GIGE --bmp true`
@@ -11,7 +13,7 @@ There are multiple ways to create a mask, in this example we will use Gimp.
 6. Select -> Invert
 7. Edit -> Fill with FG Color
 ![](images/gimp_fillblack_selection.jpg)
-
+8. Export as .bmp
 
 
  
