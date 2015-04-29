@@ -2,6 +2,6 @@
 
 #### [Getting started](Getting-started)
 #### [Installing FreeTure](Installing-FreeTure)
-#### [The configuration file](The-configuration-file)
+#### [FreeTure configuration](FreeTure)
 #### [FAQ](FAQ)
 #### [Developer Guide](Developer-Guide)
