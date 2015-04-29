@@ -1,5 +1,5 @@
 There are multiple ways to create a mask.
-The mask must be BMP monochrome or 8 bits image.
+The mask must be BMP monochrome or a 8 bits image.
 In this example we will use Gimp.
 
 1. Run FreeTure in mode 4 to get a single capture
