@@ -49,13 +49,13 @@ _Available options_:
 
 2. `-d` or `--bitdepth` can be used to set the single acquisition format. 8 for 8 bits (`MONO_8`), 12 for 12 bits (`MONO_12`). By default, the format is `MONO_8`.
 
-3. `--bmp`, `--fits` are used to save the single acquisition.  If -p or --savepath is not used, the single acquisition is saved in the current location.
+3. `--bmp`, `--fits` are used to save the single acquisition.  If -p or --savepath is not used, the single acquisition is saved in the current location. In no format is specified no file is written on the disk.
 
 4. `--display` can be set to true in order to display the grabbed frame.
 
-5. `-g` or `--gain` set the gain.
+5. `-g` or `--gain` set the gain (mandatory option).
 
-6. `-e` or `--exposure` set the exposure time (us).
+6. `-e` or `--exposure` set the exposure time (microsec, mandatory option).
 
 _Examples_:
 
@@ -65,4 +65,4 @@ Acquisition on the first available device in `MONO_8` displaying the grabbed fra
 
 Acquisition on the second available device in `MONO_12` displaying the grabbed frame and saving it in `.fits` at `/home/fripon/cap/`:
 
-`freeture -m 4 -g 400 -e 100 --display true -d 12 -id 1 --fits true -p /home/fripon/cap/`
+`freeture -m 4 -g 400 -e 100 --display true -d 12 --id 1 --fits true -p /home/fripon/cap/`
