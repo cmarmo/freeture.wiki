@@ -102,6 +102,13 @@ Format ouput of regular captures. Possible values are
 
 ## SCHEDULED CAPTURES
 
+- **ACQ_SCHEDULE_ENABLED** 
+Enable (true) or disable (false) scheduled acquisition. The format used is HHhMMmSSsEEeGGgFFfNn. h,m,s,e,g,f,n are required separators. It respectively means hours, minutes, seconds, exposure, gain, format, repetition. HH, MM, SS, EE, GG, FF(8 or 12), N are the values. Between several scheduled acquisition, the separator "," must be used.
+Example in configuration.cfg : 
+ACQ_SCHEDULE = 23h10m00s10000000e300g12f1n,
+02h10m00s1000000e300g12f1n,
+04h10m00s5000000e300g8f2n
+
 ## DETECTION PARAMETERS
 
 - **DET_ENABLED**
