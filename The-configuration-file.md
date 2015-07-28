@@ -1,7 +1,7 @@
 The configuration file configuration.cfg is mainly made for the mode 3 of FreeTure (meteor detection mode).
 
 
-___INPUT DEVICE
+---INPUT DEVICE
 
 - **CAMERA_TYPE**
 There are for now 4 available values for this parameter:
