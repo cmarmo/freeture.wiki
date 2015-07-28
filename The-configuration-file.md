@@ -1,4 +1,4 @@
-The configuration file configuration.cfg is mainly made for the mode 3 of FreeTure (meteor detection mode).
+The file configuration.cfg is mainly made for the mode 3 of FreeTure (meteor detection mode).
 
 
 ##INPUT DEVICE
@@ -78,8 +78,29 @@ Value : Integer (seconds)
 - **EXPOSURE_CONTROL_SAVE_IMAGE**
 Save jpeg image at each adjustment of exposure time.
 
+
+## REGULAR CAPTURES
+
 - **ACQ_REGULAR_CAPTURE**
 Enable or disable regular capture of images.
+
+- **ACQ_REGULAR_MODE**
+There are three available modes : DAY, NIGHT, DAYNIGHT
+ * `DAY` Images are only regularly captured form start of dawn until end of twilight.
+ * `NIGHT` Images are only regularly captured from end of twilight until start of dawn.
+ * `DAYNIGHT` Images are always regularly captured.
+
+- **ACQ_REGULAR_CFG**
+Define configuration of regular captures.
+Format : HHhMMmSSsEEeGGgFFfNn
+h,m,s,e,g,f,n are required separators. It respectively means hours, minutes, seconds, exposure, gain, format, repetition. HH, MM, SS, EE, GG, FF(8 or 12), N are the values.
+
+- **ACQ_REGULAR_OUPUT**
+Format ouput of regular captures. Possible values are 
+ * `JPEG`
+ * `FITS`
+
+## SCHEDULED CAPTURES
 
 - **DET_ENABLED**
 Enable (`true`) or disable (`false`) detection process.
