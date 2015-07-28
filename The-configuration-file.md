@@ -103,49 +103,39 @@ Format ouput of regular captures. Possible values are
 ## SCHEDULED CAPTURES
 
 - **ACQ_SCHEDULE_ENABLED** 
-Enable (true) or disable (false) scheduled acquisition. The format used is HHhMMmSSsEEeGGgFFfNn. h,m,s,e,g,f,n are required separators. It respectively means hours, minutes, seconds, exposure, gain, format, repetition. HH, MM, SS, EE, GG, FF(8 or 12), N are the values. Between several scheduled acquisition, the separator "," must be used.
+Enable (true) or disable (false) scheduled acquisition. 
+
+- **ACQ_SCHEDULE** 
+List of scheduled acquisition. The format used is HHhMMmSSsEEeGGgFFfNn. h,m,s,e,g,f,n are required separators. It respectively means hours, minutes, seconds, exposure, gain, format, repetition. HH, MM, SS, EE, GG, FF(8 or 12), N are the values. Between several scheduled acquisition, the separator "," must be used.
 Example in configuration.cfg : 
 ACQ_SCHEDULE = 23h10m00s10000000e300g12f1n,
 02h10m00s1000000e300g12f1n,
->04h10m00s5000000e300g8f2n
+04h10m00s5000000e300g8f2n
+
+- **ACQ_SCHEDULE_OUTPUT** 
+Format ouput of captures. Possible values are 
+ * `JPEG`
+ * `FITS`
 
 ## DETECTION PARAMETERS
 
 - **DET_ENABLED**
 Enable (`true`) or disable (`false`) detection process.
 
-- **DET_METHOD**
-Choose a detection method. For now, there is just one : `TEMPORAL_MTHD`
+- **DET_MODE**
+There are three possible values.
+ * `DAY`Detection only run dunring daytime.
+ * `NIGHT`Detection only run dunring night.
+ * `DAYNIGHT`Detection runs all the time.
 
-- **DET_SAVE_FITS3D**
-Enable (`true`) or disable (`false`) to save fits3D for a detected event.
+- **DET_DEBUG**
+Enable (`true`) or disable (`false`) the debug of detection method. Mainly used when CAMERA_TYPE is `VIDEO` or `FRAMES`.
 
-- **DET_SAVE_FITS2D**
-Enable (`true`) or disable (`false`) to save fits2D for each frame of a detected event.
+- **DET_DEBUG_VIDEO**
+Enable (`true`) or disable (`false`) ad debug video creation if DET_DEBUG is enabled.
 
-- **DET_SAVE_BMP**
-Enable (`true`) or disable (`false`) to save bitmap for each frame of a detected event.
-
-- **DET_SAVE_AVI**
-Enable (`true`) or disable (`false`) to save `.avi` for a detected event.
-
-- **DET_SAVE_GEMAP**
-Enable (`true`) or disable (`false`) to save map of the detected event.
-
-- **DET_SAVE_TRAIL**
-Enable (`true`) or disable (`false`) to reconstitute trail of a detected event.
-
-- **DET_SAVE_POS**
-Enable (`true`) or disable (`false`) to save positions of a detected event.
-
-- **DET_DOWNSAMPLE_ENABLED**
-If `DET_METHOD` is `TEMPORAL_MTHD`, this parameter enable to downsample each frame by 2.
-
-- **DET_NB_LE**
-If `DET_METHOD` is `TEMPORAL_MTHD`, this parameter sets the maximum number of Local event for each frame.
-
-- **DET_GE_MAX**
-If `DET_METHOD` is `TEMPORAL_MTHD`, this parameter sets the maximum number of global event.
+- **DET_DEBUG_PATH**
+Directory where to save data for debugging.
 
 - **DET_TIME_BEFORE**
 Time in seconds to save before a detected event.
@@ -156,10 +146,55 @@ Time in seconds to save after a detected event.
 - **DET_TIME_MAX**
 Maximum time in seconds for a detected event.
 
+- **DET_METHOD**
+Choose a detection method. For now, there is just one : `TEMPORAL_MTHD`
+
+- **DET_SAVE_FITS3D**
+Enable (`true`) or disable (`false`) to save fits3D for a detected event.
+
+- **DET_SAVE_FITS2D**
+Enable (`true`) or disable (`false`) to save fits2D for each frame of a detected event.
+
+- **DET_SAVE_SUM**
+Enable (`true`) or disable (`false`) to save a sum image of the detected event.
+
+- **DET_SAVE_AVI**
+Enable (`true`) or disable (`false`) to save `.avi` for a detected event.
+
+- **DET_UPDATE_MASK**
+Enable (`true`) or disable (`false`) to create an auto mask (for sun or moon).
+
+- **DET_DEBUG_UPDATE_MASK**
+Enable (`true`) or disable (`false`) to debug the auto mask.
+
+- **DET_DOWNSAMPLE_ENABLED**
+If `DET_METHOD` is `TEMPORAL_MTHD`, this parameter enable to downsample each frame by 2.
+
+- **DET_SAVE_GEMAP**
+Enable (`true`) or disable (`false`) to save the map of global events.
+
+- **DET_SAVE_DIRMAP**
+Enable (`true`) or disable (`false`) to save the map of event direction.
+
+- **DET_LE_MAX**
+If `DET_METHOD` is `TEMPORAL_MTHD`, this parameter sets the maximum number of Local event for each frame.
+
+- **DET_GE_MAX**
+If `DET_METHOD` is `TEMPORAL_MTHD`, this parameter sets the maximum number of global event.
+
+- **DET_SAVE_GE_INFOS**
+If `DET_METHOD` is `TEMPORAL_MTHD`, this parameter save informations about global events.
+
 ## STACK PARAMETERS
 
 - **STACK_ENABLED**
 Enable (`true`) or disable (`false`) to stack frames.
+
+- **STACK_MODE**
+There are three possible values.
+ * `DAY`Stacking process only run dunring daytime.
+ * `NIGHT`Stacking process only run dunring night.
+ * `DAYNIGHT`Stacking process runs all the time.
 
 - **STACK_TIME**
 Time to stack (in seconds).
@@ -173,11 +208,6 @@ Time between consecutives stacks(in seconds).
 - **STACK_REDUCTION**
 Enable (`true`) or disable (`false`) dynamic reduction to 16 bits.
 
-## STACK PARAMETERS
-
-- **STATION_NAME**
-Name of the station with the camera.
-
 ## GENERAL PARAMETERS
 
 - **DATA_PATH**
@@ -186,7 +216,46 @@ Path where to save data (stacks and events)
 - **LOG_PATH**
 Path where to save logs.
 
+- **LOG_ARCHIVE_DAY**
+Number of days while keep logs.
+
+- **LOG_SIZE_LIMIT**
+Define a limit in mo about logs consumption on the harddisk. If the logs directory is bigger than this value, logs will be deleted.
+
+- **LOG_SEVERITY**
+Define the level of severity for log messages to keep.
+
 ### STATION INFORMATIONS
+
+- **STATION_NAME**
+Name of the station with the camera.
+
+- **TELESCOP**
+Name of the station. It's a value which will be in fits keywords.
+
+- **OBSERVER**
+Person in charge. It's a value which will be in fits keywords.
+
+- **INSTRUME**
+Instrument name. It's a value which will be in fits keywords.
+
+- **CAMERA**
+Camera model name. It's a value which will be in fits keywords.
+
+- **FOCAL**
+Camera focal. It's a value which will be in fits keywords.
+
+- **APERTURE**
+Camera aperture. It's a value which will be in fits keywords.
+
+- **SITELONG**
+Longitude of the station position in decimal degrees. It's a value which will be in fits keywords.
+
+- **SITELAT**
+Latitude of the station position in decimal degrees. It's a value which will be in fits keywords.
+
+- **SITEELEV**
+Elevation of the station position in meters. It's a value which will be in fits keywords.
 
 ### MAIL CONFIGURATION
 
@@ -194,10 +263,18 @@ Path where to save logs.
 Enable (`true`) or disable (`false`) to send mail notification when a detection occurs.
 
 - **MAIL_SMTP_SERVER**
-`SMTP` server for routing mails. For now, password identification on the `SMTP` server is not implemented.
+`SMTP` server for routing mails. 
 
-- **MAIL_SMTP_HOSTNAME**
-Hostname of the smtp server.
+- **MAIL_CONNECTION_TYPE**
+There are two possible values 
+ * `NO_SECURITY`
+ * `USE_SSL`
+
+- **MAIL_SMTP_LOGIN**
+Login for smtp connection.
+
+- **MAIL_SMTP_PASSWORD**
+Password encrypted in base64. This is not very well secured. Be carefull.
 
 - **MAIL_RECIPIENT**
-Mail notification recipient. To defined several recipients, separate their mail adress by ";"
+Mail notification recipient. To defined several recipients, separate their mail adress by ","
