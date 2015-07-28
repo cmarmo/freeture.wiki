@@ -1,33 +1,24 @@
 The configuration file configuration.cfg is mainly made for the mode 3 of FreeTure (meteor detection mode).
 
+
+___INPUT DEVICE
+
 - **CAMERA_TYPE**
 There are for now 4 available values for this parameter:
-  * `BASLER` to grab frames from a Basler camera.
-  * `DMK` to grab frames from a DMK camera.
+  * `BASLER_GIGE` to grab frames from a Basler camera.
+  * `DMK_GIGE` to grab frames from a DMK camera.
   * `FRAMES` to provide frames to freeture by reading a set of recorded fits frames from a directory.
   * `VIDEO` to provide frames to freeture by reading a prerecorded video.
 
-- **CAMERA_NAME**
-If the `CAMERA_TYPE` is a GigE camera, then the camera's name has to be write here. The name can be recovered by running freeture in mode 1.
-
 - **CAMERA_ID**
-If there are several available GigE camera and `CAMERA_NAME` is not setted then the `CAMERA_ID` can be used to select the wanted device.
+If there are several available GigE camera, this parameter can be used to select the wanted device.
 The device ID can be known by running freeture in mode 1.
 
-- **VIDEO_PATH**
+- **INPUT_VIDEO_PATH**
 If `CAMERA-TYPE` is `VIDEO`, the path of the video has to be defined here.
 
-- **FRAMES_PATH**
+- **INPUT_FRAMES_DIRECTORY_PATH**
 If `CAMERA-TYPE` is `FRAMES`, the path of the fits frames has to be defined here.
-
-- **FRAMES_SEPARATOR**
-Each event's fits frames has to be numbered. The number have to be isolated by separators like "_".
-For example : frame_ 09.fit
-
-- **FRAMES_SEPARATOR_POSITION**
-This parameter get the position of the number in the fits filename.
-In the example : `frame_ 09.fit`
-The position is 1 because "_" splits the filename in two string. The first string is indexed by the number 0 and the other by the number 1
 
 - **ACQ_FPS**
 Acquisition frequency if `CAMERA_TYPE` is a GigE camera.
@@ -35,17 +26,59 @@ Acquisition frequency if `CAMERA_TYPE` is a GigE camera.
 - **ACQ_BIT_DEPTH**
 Acquisition format if `CAMERA_TYPE` is a GigE camera. Possible values are `MONO_8` or `MONO_12`
 
-- **ACQ_EXPOSURE**
-Exposure time if `CAMERA_TYPE` is a GigE camera.
-
-- **ACQ_GAIN**
-Gain if `CAMERA_TYPE` is a GigE camera.
+- **ACQ_MASK_ENABLED**
+Use mask to accelerate detection process and avoid false detections in some image's areas.
 
 - **ACQ_MASK_PATH**
 Path of the mask to apply on each frame for the detection process.
 
 - **ACQ_BUFFER_SIZE**
 Size of the buffer which keep `n` last frames in memory. Size in seconds.
+
+- **ACQ_NIGHT_EXPOSURE**
+Exposure time value to use during night.
+
+- **ACQ_NIGHT_GAIN**
+Gain value to use during night.
+
+- **ACQ_DAY_EXPOSURE**
+Exposure time value to use during daytime.
+
+- **ACQ_DAY_GAIN**
+Gain value to use during daytime.
+
+- **EPHEMERIS_ENABLED**
+Use auto-computation of sun ephemeris.
+
+- **SUN_HORIZON_1**
+Value in degree. Define the height of the sun at the horizon where we want to consider the start of sunrise and the end of sunset.
+
+- **SUN_HORIZON_2**
+Value in degree. Define the height of the sun at the horizon where we want to consider the end of sunrise and the start of sunset.
+
+- **SUNRISE_TIME**
+If EPHEMERIS_ENABLED parameter is disabled, this sunrise time will be used.
+Value : "HH:MM" format
+
+- **SUNSET_TIME**
+If EPHEMERIS_ENABLED parameter is disabled, this sunset time will be used.
+Value : "HH:MM" format
+
+- **SUNRISE_DURATION**
+Duration of the sunrise after the time define in SUNRISE_TIME.
+
+- **SUNSET_DURATION**
+Duration of the sunset after the time define in SUNSET_TIME.
+
+- **EXPOSURE_CONTROL_FREQUENCY**
+Define the interval time between exposure control. Exposure time is auto adjusted during sunrise and sunset.
+Value : Integer (seconds)
+
+- **EXPOSURE_CONTROL_SAVE_IMAGE**
+Save jpeg image at each adjustment of exposure time.
+
+- **ACQ_REGULAR_CAPTURE**
+Enable or disable regular capture of images.
 
 - **DET_ENABLED**
 Enable (`true`) or disable (`false`) detection process.
