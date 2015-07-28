@@ -102,6 +102,8 @@ Format ouput of regular captures. Possible values are
 
 ## SCHEDULED CAPTURES
 
+## DETECTION PARAMETERS
+
 - **DET_ENABLED**
 Enable (`true`) or disable (`false`) detection process.
 
@@ -147,6 +149,8 @@ Time in seconds to save after a detected event.
 - **DET_TIME_MAX**
 Maximum time in seconds for a detected event.
 
+## STACK PARAMETERS
+
 - **STACK_ENABLED**
 Enable (`true`) or disable (`false`) to stack frames.
 
@@ -162,23 +166,22 @@ Time between consecutives stacks(in seconds).
 - **STACK_REDUCTION**
 Enable (`true`) or disable (`false`) dynamic reduction to 16 bits.
 
-- **DEBUG_ENABLED**
-Enable (`true`) or disable (`false`) debug.
-
-- **DEBUG_PATH**
-Path of debugging data.
+## STACK PARAMETERS
 
 - **STATION_NAME**
 Name of the station with the camera.
 
-- **CFG_FILECOPY_ENABLED**
-Enable (`true`) or disable (`false`) to copy the configuration file for each day directory.
+## GENERAL PARAMETERS
 
 - **DATA_PATH**
 Path where to save data (stacks and events)
 
 - **LOG_PATH**
 Path where to save logs.
+
+### STATION INFORMATIONS
+
+### MAIL CONFIGURATION
 
 - **MAIL_DETECTION_ENABLED**
 Enable (`true`) or disable (`false`) to send mail notification when a detection occurs.
