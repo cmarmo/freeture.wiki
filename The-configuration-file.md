@@ -263,7 +263,7 @@ Elevation of the station position in meters. It's a value which will be in fits 
 Enable (`true`) or disable (`false`) to send mail notification when a detection occurs.
 
 - **MAIL_SMTP_SERVER**
-`SMTP` server for routing mails. 
+`SMTP` server for routing mails. Example for gmail : smtp.gmail.com
 
 - **MAIL_CONNECTION_TYPE**
 There are two possible values 
