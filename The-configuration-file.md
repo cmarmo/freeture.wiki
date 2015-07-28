@@ -107,7 +107,7 @@ Enable (true) or disable (false) scheduled acquisition. The format used is HHhMM
 Example in configuration.cfg : 
 ACQ_SCHEDULE = 23h10m00s10000000e300g12f1n,
 02h10m00s1000000e300g12f1n,
-04h10m00s5000000e300g8f2n
+>04h10m00s5000000e300g8f2n
 
 ## DETECTION PARAMETERS
 
