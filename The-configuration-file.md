@@ -20,6 +20,7 @@ If `CAMERA-TYPE` is `VIDEO`, the path of the video has to be defined here.
 - **INPUT_FRAMES_DIRECTORY_PATH**
 If `CAMERA-TYPE` is `FRAMES`, the path of the fits frames has to be defined here.
 
+##ACQUISITION PARAMETERS
 - **ACQ_FPS**
 Acquisition frequency if `CAMERA_TYPE` is a GigE camera.
 
