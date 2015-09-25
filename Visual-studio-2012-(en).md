@@ -60,6 +60,13 @@ control panel -> System and security -> System -> Advanced system settings
 3. Create the environment variable `TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 3. Add to the environment variable path: `C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 
+### 4.6. OPENSSL
+1. Precompiled openssl versions are available here : http://www.npcglib.org/~stathis/blog/precompiled-openssl/
+2. Get for example the last version : openssl-1.0.1p-vs2012.7z 
+3. Uncompress in C:/local  
+4. Create OPENSSL_INCLUDEDIR environment variable with the value : C:/local/openssl-1.0.1p-vs2012/include
+5. Create OPENSSL_LIBRARY_DIR environment variable with the value : C:/local/openssl-1.0.1p-vs2012/lib64
+
 ## 5) Generate FreeTure VS solution.
 1. Reboot the computer to take account the modifications about environment variables.
 2. Run cmake.
