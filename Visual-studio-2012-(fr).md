@@ -60,6 +60,13 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 3. Créer une variable d'environnement `TIS_LIBRARYDIR = C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 3. Ajouter à la variable d'environnement path : `C:\Users\yoan\Documents\IC Imaging Control 3.4\classlib\x64\debug`
 
+### 4.6. OPENSSL
+1. Des versions précompilées d'openssl sont disponibles à cette adresse : http://www.npcglib.org/~stathis/blog/precompiled-openssl/
+2. Télécharger la dernière version : openssl-1.0.1p-vs2012.7z à ce jour.
+3. Décompresser dans C:/local
+4. Créer la variable d'environnement OPENSSL_INCLUDEDIR avec pour chemin C:/local/openssl-1.0.1p-vs2012/include
+5. Créer la variable d'environnement OPENSSL_LIBRARY_DIR avec pour chemin C:/local/openssl-1.0.1p-vs2012/lib64
+
 ## 5) Générer la solution FreeTure.
 1. Après avoir créé/modifié différentes variables d'environnements, redémarrez l'ordinateur.
 2. Lancer cmake.
