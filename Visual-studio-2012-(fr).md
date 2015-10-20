@@ -1,7 +1,6 @@
 Ceci est un guide de configuration / génération du projet FreeTure pour Visual Studio 2012 / windows 64 bits. La première étape consiste à récupérer FreeTure depuis github. La deuxième et troisième, à respectivement installer Visual Studio 2012 et cmake. Ensuite il s'agit de récupérer les différentes librairies et enfin de générer la solution FreeTure avec cmake.
 
 ## 1) Récupérer FreeTure
---------
 Deux solutions: Cloner le projet (`git clone https://github.com/fripon/freeture.git`) ou télécharger son archive .zip
 ![](images/clone_freeture.jpg)
 
