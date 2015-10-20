@@ -78,8 +78,11 @@ control panel -> System and security -> System -> Advanced system settings
 7. Go in the directory freeture/build to run freeture solution with visual studio 2012:
 ![](images/vs_freeture_solution.jpg)
 8. In visual studio, set FreeTure (Solutions explorer) as startup project : right click on FreeTure -> Define as startup project.
+9. Add videoInput library : 
+Right click on FreeTure project -> Properties -> C/C++ -> Général -> In others include directories, add location of Github\freeture\libs\VI\include 
+Right click on FreeTure project -> Properties -> Linker -> Input-> In additional dependencies, add location of Github\freeture\libs\VI\lib64\videoInputd.lib
 9. Generate the project : 
 ![](images/vs_generate.jpg)
 10. Add program's arguments. 
-right click on FreeTure project -> Preperties
+right click on FreeTure project -> Properties
 ![](images/vs_arguments.jpg)
