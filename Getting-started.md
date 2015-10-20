@@ -69,6 +69,8 @@ Acquisition on the second available device in `MONO_12` displaying the grabbed f
 
 `freeture -m 4 -g 400 -e 100 --display true -f 12 -i 1 --fits true -p /home/fripon/cap/`
 
-Acquisition on the first device recording the fits and send it by mail : 
+Acquisition on the first device recording a fits, sending it by mail with a custom name : 
 
-`freeture -m 4 -g 400 -e 5000 -f 12 -i 0 --fits true -s -n capture
+`freeture -m 4 -g 400 -e 100 --display true --fits true -s true -n capture`
+
+![](images/single_cap_example.jpg)
