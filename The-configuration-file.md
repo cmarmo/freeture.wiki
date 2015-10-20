@@ -3,13 +3,6 @@ The file configuration.cfg is mainly made for the mode 3 of FreeTure (meteor det
 
 ##INPUT DEVICE
 
-- **CAMERA_TYPE**
-There are for now 4 available values for this parameter:
-  * `BASLER_GIGE` to grab frames from a Basler camera.
-  * `DMK_GIGE` to grab frames from a DMK camera.
-  * `FRAMES` to provide frames to freeture by reading a set of recorded fits frames from a directory.
-  * `VIDEO` to provide frames to freeture by reading a prerecorded video.
-
 - **CAMERA_ID**
 If there are several available GigE camera, this parameter can be used to select the wanted device.
 The device ID can be known by running freeture in mode 1.
@@ -22,10 +15,16 @@ If `CAMERA-TYPE` is `FRAMES`, the path of the fits frames has to be defined here
 
 ##ACQUISITION PARAMETERS
 - **ACQ_FPS**
-Acquisition frequency if `CAMERA_TYPE` is a GigE camera.
+Acquisition frequency.
 
 - **ACQ_BIT_DEPTH**
-Acquisition format if `CAMERA_TYPE` is a GigE camera. Possible values are `MONO_8` or `MONO_12`
+Acquisition format. Possible values are `MONO_8` or `MONO_12`
+
+- **ACQ_RES_CUSTOM_SIZE**
+Enable custom resolution. Values : true or false.
+
+- **ACQ_RES_SIZE**
+If ACQ_RES_CUSTOM_SIZE is true, this parameter defines the camera image size in this format : WIDTHxHEIGHT (example : 640x480)
 
 - **ACQ_MASK_ENABLED**
 Use mask to accelerate detection process and avoid false detections in some image's areas.
@@ -157,6 +156,9 @@ Enable (`true`) or disable (`false`) to save fits2D for each frame of a detected
 
 - **DET_SAVE_SUM**
 Enable (`true`) or disable (`false`) to save a sum image of the detected event.
+
+- **DET_SAVE_SUM_WITH_HIST_EQUALIZATION**
+Enable histogram equalization on the sum of the detected event.
 
 - **DET_SAVE_AVI**
 Enable (`true`) or disable (`false`) to save `.avi` for a detected event.
