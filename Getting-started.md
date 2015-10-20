@@ -37,6 +37,8 @@ The `-t` option can be used to define an execution time (in seconds) of freeture
 
 `freeture -m 3 -t 3600 -c /home/fripon/configuration.cfg`
 
+The ESCAPE key can be pressed to stop freeture.
+
 **MODE 4 : Single capture**
 
 This mode can be used to make a single capture with a GigE camera.
