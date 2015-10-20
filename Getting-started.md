@@ -10,6 +10,8 @@
 
 * **Which mode to use ?**
 
+Four modes are available with FreeTure. The third mode is the main one.
+
 1. MODE 1 : List connected devices
 2. MODE 2 : (disabled)
 3. MODE 3 : Run meteor detection
@@ -17,19 +19,15 @@
 
 * **Which mode with which options ?**
 
-Four modes are available with FreeTure. The third mode is the main one.
-
 **MODE 1 : List availables GigE cameras**
 
-`freeture -m 1`
+`freeture -m 1` or `freeture`
 
 ![](images/freeture_mode_1.png)
 
 **MODE 2 : Check and print parameters of the configuration file**
 
-This mode check if the parameters values in the configuration file are correct or not. It also print the parameters. The -c option need to be used if the configuration file is not in the default location (`/usr/share/freeture/configuration.cfg`). The other options have no effects on this second mode.
-
-`freeture -m 2 -c /home/fripon/configuration.cfg`
+(disabled)
 
 **MODE 3 : Run meteor detection process / stacking process**
 
