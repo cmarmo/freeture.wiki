@@ -80,6 +80,7 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 8. Dans visual studio, définir FreeTure (dans l'explorateur de solutions) comme projet de démarrage : clique droit sur FreeTure -> Définir comme projet de démarrage.
 9. Ajout de videoInput : 
 Clic droit sur le projet FreeTure -> Propriétés-> C/C++ -> Général -> Dans autres répertoires includes, ajouter le répertoire qui contient videoInput.h :  Github\freeture\libs\VI\include 
+
 Clic droit sur le projet FreeTure -> Propriétés-> Editeur de liens -> Entrée-> Dans dépendances supplémentaires, ajouter :  Github\freeture\libs\VI\lib64\videoInputd.lib
 9. Générer le projet : 
 ![](images/vs_generate.jpg)
