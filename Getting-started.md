@@ -10,10 +10,10 @@
 
 * **Which mode to use ?**
 
-Just type `freeture` and available modes will be printed.
-
-
-![](images/freeture.jpg)
+1. MODE 1 : List connected devices
+2. MODE 2 : (disabled)
+3. MODE 3 : Run meteor detection
+4. MODE 4 : Run single capture
 
 * **Which mode with which options ?**
 
