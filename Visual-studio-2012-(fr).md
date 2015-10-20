@@ -1,6 +1,7 @@
 Ceci est un guide de configuration / génération du projet FreeTure pour Visual Studio 2012 / windows 64 bits. La première étape consiste à récupérer FreeTure depuis github. La deuxième et troisième, à respectivement installer Visual Studio 2012 et cmake. Ensuite il s'agit de récupérer les différentes librairies et enfin de générer la solution FreeTure avec cmake.
 
 ## 1) Récupérer FreeTure
+--------
 Deux solutions: Cloner le projet (`git clone https://github.com/fripon/freeture.git`) ou télécharger son archive .zip
 ![](images/clone_freeture.jpg)
 
@@ -82,6 +83,7 @@ Panneau de configuration -> Système et sécurité -> Système -> Paramètres sy
 Clic droit sur le projet FreeTure -> Propriétés-> C/C++ -> Général -> Dans autres répertoires includes, ajouter le répertoire qui contient videoInput.h :  Github\freeture\libs\VI\include 
 
 Clic droit sur le projet FreeTure -> Propriétés-> Editeur de liens -> Entrée-> Dans dépendances supplémentaires, ajouter :  Github\freeture\libs\VI\lib64\videoInputd.lib
+
 9. Générer le projet : 
 ![](images/vs_generate.jpg)
 10. Ajouter des arguments en entrée du programme. 
