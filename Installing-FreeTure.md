@@ -33,5 +33,8 @@ Before starting installation take a look on FreeTure [dependencies](FreeTure-Dep
 **Windows systems**
 
 ![](images/winstaller-1.jpg)
-![](images/winstaller-1.jpg)
-![](images/winstaller-1.jpg)
+![](images/winstaller-2.jpg)
+![](images/winstaller-3.jpg)
+![](images/winstaller-4.jpg)
+![](images/winstaller-5.jpg)
+![](images/winstaller-6.jpg)
