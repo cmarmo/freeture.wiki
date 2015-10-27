@@ -39,7 +39,7 @@ Execute freeture-X.X.exe
 ![](images/winstaller-3.jpg)
 ![](images/winstaller-4.jpg)
 
-Check the option to use easily use freeture in windows console.
+Check the above option to easily use freeture in windows console.
 
 ![](images/winstaller-5.jpg)
 ![](images/winstaller-6.jpg)
