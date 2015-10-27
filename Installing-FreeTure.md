@@ -32,4 +32,6 @@ Before starting installation take a look on FreeTure [dependencies](FreeTure-Dep
 
 **Windows systems**
 
-Windows package is not yet available. Please refer to [instructions for developers](Developer-Guide) under Windows.
+![](images/winstaller-1.jpg)
+![](images/winstaller-1.jpg)
+![](images/winstaller-1.jpg)
