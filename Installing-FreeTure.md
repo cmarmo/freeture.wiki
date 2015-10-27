@@ -24,9 +24,11 @@ Before starting installation take a look on FreeTure [dependencies](FreeTure-Dep
 
 8. or just run freeture from src/ : `./freeture`
 
-* From debian package
+**NOTA BENE**
 
-`sudo dpkg -i freeture-X.X-X_amd64.deb`
+`FreeTure` depends on the [Aravis](https://wiki.gnome.org/Projects/Aravis) library, that is not yet distributed in official linux distributions. When configuring `FreeTure` you may need to specify Aravis flags by hand. This is possible using the following command:
+
+`./configure ARV_CFLAGS='-I<custom_aravis_include_dir>' ARV_LIBS='-L<custom_aravis_lib_dir> -laravis-0.4 -lm'`
 
 **Windows systems**
 
