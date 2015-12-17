@@ -55,6 +55,8 @@ _Available options in this mode_:
 
 4. `-e` or `--exposure` to set the exposure time (microseconds unit).
 
+5. `-f` can be used to set the index of the acquisition format. To see available format index for a device, use `--listformats` with `-d`
+
 Example : `freeture -m 2 -d 1 -e 100 -g 300 --display`
 
 The ESCAPE key can be pressed to stop acquisition.
