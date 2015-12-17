@@ -12,7 +12,16 @@
 
 Use the option `-l` or `--listdevices`
 
+On linux :
 ![](images/freeture_list_devices.png)
+
+On Windows : 
+![](images/freeture_list_devices_windows.png)
+
+Note that for usb cameras on windows, videoInput sdk is used. However it is limited.
+Parameters like exposure and gain cannot be setted.
+
+* **How to list available format on a specific device?**
 
 * **Which mode to use ?**
 
