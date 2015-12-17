@@ -50,5 +50,4 @@ Check the above option to easily use freeture in windows console.
 6.
 ![](images/winstaller-6.jpg)
 
-## To start to use freeture on windows, open a command prompt and type "freeture" with some options. 
-(if the checkbox on the step 4 of the installation has been checked)
+### To start to use freeture on windows, open a command prompt and type "freeture" with some options.  (if the checkbox on the step 4 of the installation has been checked)
