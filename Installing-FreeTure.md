@@ -34,14 +34,21 @@ Before starting installation take a look on FreeTure [dependencies](FreeTure-Dep
 
 Execute freeture-X.X.exe
 
+1.
 ![](images/winstaller-1.jpg)
+2.
 ![](images/winstaller-2.jpg)
+3.
 ![](images/winstaller-3.jpg)
+4.
 ![](images/winstaller-4.jpg)
 
 Check the above option to easily use freeture in windows console.
 
+5.
 ![](images/winstaller-5.jpg)
+6.
 ![](images/winstaller-6.jpg)
 
-## To start to use freeture on windows, open a command prompt and type "freeture" with some options.
+## To start to use freeture on windows, open a command prompt and type "freeture" with some options. 
+(if the checkbox on the step 4 of the installation has been checked)
