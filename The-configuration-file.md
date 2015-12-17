@@ -4,27 +4,35 @@ The file configuration.cfg is mainly made for the mode 3 of FreeTure (meteor det
 ##INPUT DEVICE
 
 - **CAMERA_ID**
-If there are several available GigE camera, this parameter can be used to select the wanted device.
-The device ID can be known by running freeture in mode 1.
+If there are several available cameras, this parameter can be used to select the wanted device.
+The device ID can be known by running freeture `-l option`. If videos or frames directories are wished in input, the values `VIDEOFILE` or `FRAMESDIR` can be used.
 
 - **INPUT_VIDEO_PATH**
-If `CAMERA-TYPE` is `VIDEO`, the path of the video has to be defined here.
+If `CAMERA_ID` 's value is `VIDEOFILE`, path of videos can be defined here separated by a comma.
 
 - **INPUT_FRAMES_DIRECTORY_PATH**
-If `CAMERA-TYPE` is `FRAMES`, the path of the fits frames has to be defined here.
+If `CAMERA_ID` is `FRAMESDIR`, path of fits frames directories can be defined here separated by a comma.
+
+- **INPUT_TIME_INTERVAL**
+This value in milliseconds indicates the time between two video's frames or the loading of two fits frames.
+It is used to slow down the acquisition in order to give more time to the detection process.
 
 ##ACQUISITION PARAMETERS
 - **ACQ_FPS**
 Acquisition frequency.
 
-- **ACQ_BIT_DEPTH**
-Acquisition format. Possible values are `MONO_8` or `MONO_12`
+- **ACQ_FORMAT**
+Index of the acquisition format to use. 
+Possible values can be known by using freeture with `--listformats` and `-d` option. 
 
 - **ACQ_RES_CUSTOM_SIZE**
 Enable custom resolution. Values : true or false.
 
 - **ACQ_RES_SIZE**
 If ACQ_RES_CUSTOM_SIZE is true, this parameter defines the camera image size in this format : WIDTHxHEIGHT (example : 640x480)
+
+- **SHIFT_BITS**
+Enable to shift bits on images. It has to be used for gige dmk cameras in MONO12.
 
 - **ACQ_MASK_ENABLED**
 Use mask to accelerate detection process and avoid false detections in some image's areas.
@@ -36,13 +44,13 @@ Path of the mask to apply on each frame for the detection process.
 Size of the buffer which keep `n` last frames in memory. Size in seconds.
 
 - **ACQ_NIGHT_EXPOSURE**
-Exposure time value to use during night.
+Exposure time (in us) value to use during night.
 
 - **ACQ_NIGHT_GAIN**
 Gain value to use during night.
 
 - **ACQ_DAY_EXPOSURE**
-Exposure time value to use during daytime.
+Exposure time (in us) value to use during daytime.
 
 - **ACQ_DAY_GAIN**
 Gain value to use during daytime.
@@ -130,17 +138,11 @@ There are three possible values.
 - **DET_DEBUG**
 Enable (`true`) or disable (`false`) the debug of detection method. Mainly used when CAMERA_TYPE is `VIDEO` or `FRAMES`.
 
-- **DET_DEBUG_VIDEO**
-Enable (`true`) or disable (`false`) ad debug video creation if DET_DEBUG is enabled.
-
 - **DET_DEBUG_PATH**
 Directory where to save data for debugging.
 
-- **DET_TIME_BEFORE**
-Time in seconds to save before a detected event.
-
-- **DET_TIME_AFTER**
-Time in seconds to save after a detected event.
+- **DET_TIME_AROUND**
+Time to keep and save, in seconds, before and after a detected event.
 
 - **DET_TIME_MAX**
 Maximum time in seconds for a detected event.
