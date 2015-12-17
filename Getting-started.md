@@ -23,7 +23,9 @@ On Windows :
 Note that for usb cameras on windows, videoInput [VI] sdk is used. However it is limited.
 Parameters like exposure and gain cannot be controlled.
 
-* **How to list available format on a specific device?**
+* **How to list available format on a specific device ?**
+
+Example : `freeture -d 0 --listformats`
 
 * **Which mode to use ?**
 
