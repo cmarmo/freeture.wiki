@@ -20,8 +20,8 @@ On Windows :
 
 ![](images/freeture_list_devices_windows.png)
 
-Note that for usb cameras on windows, videoInput sdk is used. However it is limited.
-Parameters like exposure and gain cannot be setted.
+Note that for usb cameras on windows, videoInput [VI] sdk is used. However it is limited.
+Parameters like exposure and gain cannot be controlled.
 
 * **How to list available format on a specific device?**
 
@@ -55,6 +55,8 @@ _Available options in this mode_:
 
 Example : `freeture -m 2 -d 1 -e 100 -g 300 --display`
 
+The ESCAPE key can be pressed to stop acquisition.
+
 **MODE 3 : Run meteor detection process / stacking process**
 
 This mode runs the meteor detection process and/or the stack process. It depends of the parameters set in the configuration file.
@@ -71,11 +73,11 @@ This mode can be used to run a single capture on a camera.
 
 _Available options_:
 
-1. `-i` or `--id` specifies the device to use. (Default value is 0). Freeture can be executed in mode 1 to see the available id values.
+1. `-d` specifies the device to use. (Default value is 0). Freeture can be executed with option `-l` to see the available id values.
 
-2. `-f` or `--bitdepth` can be used to set the acquisition format. 8 for 8 bits (`MONO_8`), 12 for 12 bits (`MONO_12`). By default, the format is `MONO_8`. Default value is MONO_8.
+2. `-f` can be used to set the index of the acquisition format. To see available format index for a device, use `--listformats` with `-d`
 
-3. `--bmp`, `--fits` are used to save the single acquisition.  If -p or --savepath is not used, the single acquisition is saved in the current location. 
+3. `--bmp`, `--fits` are used to save the single acquisition.  If `-p` or `--savepath` is not used, the single acquisition is saved in the current location. 
 
 4. `--display` can be set to true in order to display the grabbed frame.
 
@@ -83,20 +85,20 @@ _Available options_:
 
 6. `-e` or `--exposure` set the exposure time (microseconds unit).
 
-7. If `--fits` option is setted to true, `-s` and `-n` options can be used. `-s` is used to send by mail the fits file (`-c` option must be defined because `-s` option use the mail configuration defined in the file). `-n` option can be used to give a name to the fits file. 
+7. If `--fits` option is used, `-s` and `-n` options can also be used. `-s` is used to send by mail the fits file (`-c` option must be defined because `-s` option use the mail configuration defined in the file). `-n` option can be used to give a name to the fits file. 
 
 _Examples_:
 
-Acquisition on the first available device in `MONO_8` displaying the grabbed frame:
+Acquisition on the first available device in `MONO8` which correspond to the index 0 among pixel formats, displaying the grabbed frame:
 
-`freeture -m 4 -g 400 -e 100 --display true`
+`freeture -m 4 -f 0 -g 400 -e 100 --display`
 
-Acquisition on the second available device in `MONO_12` displaying the grabbed frame and saving it in `.fits` at `/home/fripon/cap/`:
+Acquisition on the second available device in `MONO12` (index 1), displaying the grabbed frame and saving it in `.fits` at `/home/fripon/cap/`:
 
-`freeture -m 4 -g 400 -e 100 --display true -f 12 -i 1 --fits true -p /home/fripon/cap/`
+`freeture -m 4 -g 400 -e 100 --display -f 1 -d 1 --fits -p /home/fripon/cap/`
 
 Acquisition on the first device recording a fits, sending it by mail with a custom name : 
 
-`freeture -m 4 -g 400 -e 100 --display true --fits true -s true -n capture`
+`freeture -m 4 -g 400 -e 100 --display --fits -s -n capture`
 
 ![](images/single_cap_example.jpg)
