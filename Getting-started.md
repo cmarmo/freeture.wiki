@@ -8,6 +8,12 @@
 
 ![](images/freeture_help.jpg)
 
+* **How to list available devices ?**
+
+Use the option `-l` or `--listdevices`
+
+![](images/freeture_list_devices.png)
+
 * **Which mode to use ?**
 
 Four modes are available with FreeTure. The third mode is the main one.
@@ -22,8 +28,6 @@ Four modes are available with FreeTure. The third mode is the main one.
 **MODE 1 : Check configuration file**
 
 `freeture -m 1 -c path_of_configuration_file`
-
-![](images/freeture_list_devices.png)
 
 **MODE 2 : Run continuous acquisition**
 
