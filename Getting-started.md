@@ -23,7 +23,7 @@ Four modes are available with FreeTure. The third mode is the main one.
 
 `freeture -m 1` or `freeture`
 
-![](images/freeture_mode_1.png)
+![](images/freeture_list_devices.png)
 
 **MODE 2 : Check and print parameters of the configuration file**
 
