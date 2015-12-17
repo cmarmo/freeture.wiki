@@ -43,3 +43,5 @@ Check the above option to easily use freeture in windows console.
 
 ![](images/winstaller-5.jpg)
 ![](images/winstaller-6.jpg)
+
+To use freeture on windows, open the command prompt and type "freeture" with some options.
