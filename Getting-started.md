@@ -4,7 +4,7 @@
 
 * **How to get help informations ?**
 
-`freeture -h` or `freeture --help`
+`freeture`
 
 ![](images/freeture_help.jpg)
 
@@ -12,22 +12,33 @@
 
 Four modes are available with FreeTure. The third mode is the main one.
 
-1. MODE 1 : List connected devices
-2. MODE 2 : (disabled)
+1. MODE 1 : Check configuration file parameters
+2. MODE 2 : Run continuous acquisition
 3. MODE 3 : Run meteor detection
 4. MODE 4 : Run single capture
 
 * **Which mode with which options ?**
 
-**MODE 1 : List availables GigE cameras**
+**MODE 1 : Check configuration file**
 
-`freeture -m 1` or `freeture`
+`freeture -m 1 -c path_of_configuration_file`
 
 ![](images/freeture_list_devices.png)
 
-**MODE 2 : Check and print parameters of the configuration file**
+**MODE 2 : Run continuous acquisition**
 
-(disabled)
+This mode can be used to run a continuous capture on a camera.
+_Available options in this mode_:
+
+1. `-d` Identification number (default value is 0) of the device to use (use freeture -l to list cameras)
+
+2. Use `--display` to display the grabbed frame. (Can slow down the acquisition frequency...)
+
+3. `-g` or `--gain` to set the gain.
+
+4. `-e` or `--exposure` to set the exposure time (microseconds unit).
+
+Example : `freeture -m 2 -d 1 -e 100 -g 300 --display`
 
 **MODE 3 : Run meteor detection process / stacking process**
 
