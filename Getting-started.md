@@ -63,7 +63,7 @@ The ESCAPE key can be pressed to stop acquisition.
 
 **MODE 3 : Run meteor detection process / stacking process**
 
-This mode runs the meteor detection process and/or the stack process. It depends of the parameters set in the configuration file.
+This mode runs the meteor detection process and/or the stack process. It depends of the parameters setted in the configuration file.
 The `-c` option need to be used if the configuration file is not in the default location (`/usr/share/freeture/configuration.cfg`).
 The `-t` option can be used to define an execution time (in seconds) of freeture in mode 3. If it is not defined, freeture runs indefinitely. The other options have no effects on this third mode.
 
