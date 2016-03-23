@@ -14,8 +14,8 @@ In this example we will use Gimp.
 7. Edit -> Fill with FG Color
 ![](images/gimp_fillblack_selection.jpg)
 8. Change the number of colors
-   image -> mode -> indexed colors  : number of colors-> 2
-8. Export as mask.bmp
+image -> mode -> indexed colors  : number of colors-> 2
+9. Export as mask.bmp
 
 
 
