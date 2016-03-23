@@ -16,7 +16,6 @@ In this example we will use Gimp.
 8. Change the number of colors
 
 image -> mode -> indexed colors  : number of colors-> 2
-
 9. Export as mask.bmp
 
 
