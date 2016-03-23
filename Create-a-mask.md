@@ -11,11 +11,9 @@ In this example we will use Gimp.
 5. Edit -> Fill with BG Color
 ![](images/gimp_fillwhite_selection.jpg)
 6. Select -> Invert
-7. Edit -> Fill with FG Color
+7. Edit -> Fill with FG Color :
 ![](images/gimp_fillblack_selection.jpg)
-8. Change the number of colors
-
-image -> mode -> indexed colors  : number of colors-> 2
+8. Change the number of colors : image -> mode -> indexed colors  : number of colors-> 2
 9. Export as mask.bmp
 
 
