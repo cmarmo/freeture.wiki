@@ -215,10 +215,10 @@ Enable (`true`) or disable (`false`) dynamic reduction to 16 bits.
 ## GENERAL PARAMETERS
 
 - **DATA_PATH**
-Path where to save data (stacks and events)
+Absolute path where to save data (stacks and events)
 
 - **LOG_PATH**
-Path where to save logs.
+Absolute path where to save logs.
 
 - **LOG_ARCHIVE_DAY**
 Number of days while keep logs.
