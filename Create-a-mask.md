@@ -3,7 +3,7 @@ The mask must be BMP monochrome or a 8 bits image.
 In this example we will use Gimp.
 
 1. Run FreeTure in mode 4 to get a single capture
-`freeture -m 4 -g 2 -e 150 --camtype DMK_GIGE --bmp true`
+`freeture -m 4 -g 2 -e 150 --bmp true`
 2. Open the capture with Gimp
 3. Tools -> Selection Tools -> Ellipse Select
 4. Select an area on the image
