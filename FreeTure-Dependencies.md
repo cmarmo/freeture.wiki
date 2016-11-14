@@ -6,7 +6,7 @@ The following libraries must be installed on your system.
 
 * [GLIB-2](https://developer.gnome.org/glib/stable/)
 
-* [CRYPTO](https://www.openssl.org/docs/manmaster/crypto/crypto.html) the OpenSSL cryptographic library
+* [CRYPTO](https://www.openssl.org/docs/man1.0.1/crypto/crypto.html) the OpenSSL cryptographic library
 
 * [BOOST](http://www.boost.org/) starting from version 1.54
 
