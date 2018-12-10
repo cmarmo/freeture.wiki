@@ -6,6 +6,4 @@
 #### [Supported cameras](Supported-cameras)
 #### [FAQ](FAQ)
 #### [Developer Guide](Developer-Guide)
-=======
-Welcome to the freeture wiki!
 
