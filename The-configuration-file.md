@@ -28,6 +28,9 @@ Possible values can be known by using freeture with `--listformats` and `-d` opt
 - **ACQ_RES_CUSTOM_SIZE**
 Enable custom resolution. Values : true or false.
 
+- **ACQ_OFFSET = 0,0**
+Specify camera x,y offset. Format : (x),(y). Ex. "150,100"
+
 - **ACQ_RES_SIZE**
 If ACQ_RES_CUSTOM_SIZE is true, this parameter defines the camera image size in this format : WIDTHxHEIGHT (example : 640x480)
 
