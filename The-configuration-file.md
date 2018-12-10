@@ -104,6 +104,9 @@ There are three available modes : DAY, NIGHT, DAYNIGHT
 Define configuration of regular captures.
 Format : HHhMMmSSsEEeGGgFFfNn
 h,m,s,e,g,f,n are required separators. It respectively means hours, minutes, seconds, exposure, gain, format, repetition. HH, MM, SS, EE, GG, FF(8 or 12), N are the values.
+ 
+- **ACQ_REGULAR_PRFX**
+Captured image prefix
 
 - **ACQ_REGULAR_OUPUT**
 Format ouput of regular captures. Possible values are 
