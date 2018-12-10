@@ -28,7 +28,7 @@ Possible values can be known by using freeture with `--listformats` and `-d` opt
 - **ACQ_RES_CUSTOM_SIZE**
 Enable custom resolution. Values : true or false.
 
-- **ACQ_OFFSET = 0,0**
+- **ACQ_OFFSET**
 Specify camera x,y offset. Format : (x),(y). Ex. "150,100"
 
 - **ACQ_RES_SIZE**
