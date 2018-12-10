@@ -1,6 +1,6 @@
 **Downloading `FreeTure`**
 
-The `FreeTure` source code is available from [github](https://github.com/fripon/freeture)
+The `FreeTure` source code is available from [github](https://github.com/cmarmo/freeture)
 
 **Linux systems**
 
@@ -8,13 +8,13 @@ Before starting installation take a look on FreeTure [dependencies](FreeTure-Dep
 
 * From sources
 
-1. Get freeture-X.X.tar.gz from the [Release](https://github.com/fripon/freeture/releases) section, then go to step 2, or directly [cloning the development](https://github.com/fripon/freeture.git) version then go to step 3.
+1. Get freeture-X.X.tar.gz from the [Release](https://github.com/cmarmo/freeture/releases) section, then go to step 2, or directly [cloning the development](https://github.com/cmarmo/freeture.git) version then go to step 3.
 
 2. Extract files from the archive : `tar-xzvf freeture-X.X.tar.gz`
 
 3. `cd freeture`
 
-4. `sh bootstrap.sh `
+4. `./autogen.sh`
 
 5. `./configure`
 
@@ -28,7 +28,9 @@ Before starting installation take a look on FreeTure [dependencies](FreeTure-Dep
 
 `FreeTure` depends on the [Aravis](https://wiki.gnome.org/Projects/Aravis) library, that is not yet distributed in official linux distributions. When configuring `FreeTure` you may need to specify Aravis flags by hand. This is possible using the following command:
 
-`./configure ARV_CFLAGS='-I<custom_aravis_include_dir>' ARV_LIBS='-L<custom_aravis_lib_dir> -laravis-0.4 -lm'`
+`./configure ARV_CFLAGS='-I<custom_aravis_include_dir>' ARV_LIBS='-L<custom_aravis_lib_dir> -laravis-0.6 -lm'`
+
+Note that aravis-0.6 is now available for [Debian sid](https://packages.debian.org/sid/aravis-tools)
 
 **Windows systems**
 
