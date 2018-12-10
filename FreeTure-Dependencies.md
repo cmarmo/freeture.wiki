@@ -10,12 +10,12 @@ The following libraries must be installed on your system.
 
 * [BOOST](http://www.boost.org/) starting from version 1.54
 
-* [OpenCV](http://opencv.org/) starting from version 2.3 (not working yet with ```OPENCV 3.0 Beta```)
+* [OpenCV](http://opencv.org/) starting from version 2.3
 
 * [CFITSIO](http://heasarc.gsfc.nasa.gov/fitsio/fitsio.html) starting from version 2.3
 
 * [V4L2](http://www.linuxtv.org/) for cameras other than GigaEthernet
 
-* [ARAVIS](https://wiki.gnome.org/Projects/Aravis) starting from version 0.4. For GigeEthernet cameras. Take a look at the Aravis installation and dependencies on [this page](https://github.com/TheImagingSource/tiscamera/wiki/Aravis).
+* [ARAVIS](https://wiki.gnome.org/Projects/Aravis) version 0.6. For GigeEthernet cameras. Take a look at the Aravis installation and dependencies on [this page](https://github.com/TheImagingSource/tiscamera/wiki/Aravis).
 
-   NOTA BENE : current version of ```FreeTure``` uses [ARAVIS tag 0_3_7](https://github.com/GNOME/aravis/releases/tag/ARAVIS_0_3_7) 
+   NOTA BENE : current version of ```FreeTure``` uses [ARAVIS tag 0_6](https://github.com/AravisProject/aravis/releases/tag/ARAVIS_0_6_0) 
